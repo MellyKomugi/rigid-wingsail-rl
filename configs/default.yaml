@@ -1,0 +1,19 @@
+# Physical parameters (simplified rigid wingsail)
+air_density: 1.225        # kg/m3
+sail_area: 12.0           # m2
+stall_angle_deg: 15.0     # stall at this angle of attack
+max_aoa_deg: 30.0         # actuator limits
+max_aoa_rate_deg: 5.0     # max change per step
+
+# Episode
+dt: 0.5                   # s per step
+episode_steps: 600
+
+# Reward weights (to be tuned)
+w_thrust: 1.0
+w_actuation: 0.05
+w_stall: 1.0
+
+# Training
+total_timesteps: 500000
+seed: 0
